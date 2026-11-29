@@ -8,3 +8,5 @@ function compterMots(texte) {
 
 console.log(saluer("Alice"));
 console.log("Nombre de mots :", compterMots("Bonjour le monde"));
+
+/* comment
